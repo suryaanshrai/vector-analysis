@@ -1,0 +1,14 @@
+[project]
+name = "vector-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.8",
+    "einops>=0.8.2",
+    "pandas>=2.3.3",
+    "renumics-spotlight>=1.7.3",
+    "scikit-learn>=1.8.0",
+    "sentence-transformers>=5.4.1",
+]
